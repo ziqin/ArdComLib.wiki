@@ -1,15 +1,15 @@
-## °²×°
+## å®‰è£…
 
-- [[°²×° AndComLib|°²×°]]
-- [ÏÂÔØ ArduinoJson](https://github.com/bblanchon/ArduinoJson/releases)
+- [[å®‰è£… AndComLib|å®‰è£…]]
+- [ä¸‹è½½ ArduinoJson](https://github.com/bblanchon/ArduinoJson/releases)
 
-## Í¨ĞÅĞ­Òé
+## é€šä¿¡åè®®
 
-- [[Í¨ĞÅÁ÷³Ì|Í¨ĞÅĞ­Òé#Í¨ĞÅÁ÷³Ì]]
-- [[ÏûÏ¢¸ñÊ½|Í¨ĞÅĞ­Òé#ÏûÏ¢¸ñÊ½]]
+- [[é€šä¿¡æµç¨‹|é€šä¿¡åè®®#é€šä¿¡æµç¨‹]]
+- [[æ¶ˆæ¯æ ¼å¼|é€šä¿¡åè®®#æ¶ˆæ¯æ ¼å¼]]
 
-## Àà¿âÊ¹ÓÃ
+## ç±»åº“ä½¿ç”¨
 
-- [[Ê¹ÓÃÊ¾Àı]]
-- [[Classes Referance]]
-- [[±àĞ´×Ô¼ºµÄ Watcher]]
+- [[ä½¿ç”¨ç¤ºä¾‹]]
+- [[Classes Reference]]
+- [[ç¼–å†™è‡ªå·±çš„ Watcher]]
