@@ -57,7 +57,7 @@ msgr.work();
 
  返回该`Watcher`实例的名称
 
-- `virtual JsonVariant value()`
+- `virtual Variant value()`
 
  返回该`Watcher`实例的读数
 
@@ -78,7 +78,7 @@ msgr.work();
 
  初始化 （参数：名称，引脚编号）
 
-- `virtual JsonVariant value() override`
+- `virtual Variant value() override`
 
  返回该实例对应的数字信号传感器的读数，`HIGH`则返回`true`，`LOW`返回`false`
 
@@ -105,7 +105,7 @@ DigitalWatcher human("Human", 7);
 
  初始化 （参数：名称，引脚编号）
  
-- `virtual JsonVariant value() override`
+- `virtual Variant value() override`
 
  返回该实例对应的模拟信号传感器的读数，其值为 0-1023 之间的整数。
  
@@ -132,7 +132,7 @@ AnalogWatcher light("Sunlight", 0);
 
  初始化 （参数：名称，引脚编号，连续读取次数）
 
-- `JsonVariant value() override`
+- `Variant value() override`
 
  返回该实例对应的模拟信号传感器的多次读数的平均值，其值为 0-1023 之间的浮点数。
 
@@ -164,7 +164,7 @@ AverageWatcher light("Sunlight", 0, 5);
 
  添加模拟信号传感器 （参数：引脚编号）
  
-- `JsonVariant value() override`
+- `Variant value() override`
 
  返回该实例对应的多个传感器读数的平均值，其值为 0-1023 之间的浮点数
 
@@ -199,7 +199,7 @@ light.addSensor(2);
 
  初始化 （参数：名称，引脚编号，参数类型为`unsigned`的用户函数）
  
-- `template <typename T> JsonVariant TransWatcher<T>::value() override`
+- `template <typename T> Variant TransWatcher<T>::value() override`
 
  返回用户函数对传感器读数的转换结果
 
