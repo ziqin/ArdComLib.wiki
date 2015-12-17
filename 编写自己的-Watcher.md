@@ -10,7 +10,8 @@ ArdComLib 提供了 [[DigitalWatcher|Classes-Reference#digitalwatcher]]、[[Anal
 
 1. 从 ArdComLib 的`example/MyWatcher`目录下复制`MyWatcher.h`到当前 sketch 文件（`*.ino`）所在的项目目录中。
 2. 将文件名由`MyWatcher.h`改为`TemWatcher.h`。
-3. 将`TemWatcher.h`中所有的`MyWatcher`改为`TemWatcher`，包括宏定义、类名称、构造函数处。（不妨利用文本编辑器的批量替换功能来完成。）
+3. 用 Arduino IDE 重新打开 sketch 文件，此时同目录下的`TemWatcher.h`也会在 Arduino IDE 中打开。
+4. 将`TemWatcher.h`中所有的`MyWatcher`改为`TemWatcher`，包括宏定义、类名称、构造函数处。（不妨利用文本编辑器的批量替换功能来完成。）
 
 完成后，我们就有了这样一个文件：
 
