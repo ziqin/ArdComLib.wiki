@@ -10,7 +10,7 @@ ArdComLib 提供了 [[DigitalWatcher|Classes-Reference#digitalwatcher]]、[[Anal
 
 1. 从 ArdComLib 的`example/MyWatcher`目录下复制`MyWatcher.h`到当前 sketch 文件（`*.ino`）所在的项目目录中。
 2. 将文件名由`MyWatcher.h`改为`TemWatcher.h`。
-3. 将`TemWatcher.h`中所有的`MyWatcher`改为`TemWatcher`，包括宏定义、类名称、建构函数处。（不妨利用文本编辑器的批量替换功能来完成。）
+3. 将`TemWatcher.h`中所有的`MyWatcher`改为`TemWatcher`，包括宏定义、类名称、构造函数处。（不妨利用文本编辑器的批量替换功能来完成。）
 
 完成后，我们就有了这样一个文件：
 
@@ -83,8 +83,8 @@ private:
  
 ### 三、实现功能
 
-1. 在建构函数`TemWatcher()`中添加一个参数（`uint8_t pin`）表示 DHT11 传感器传输数据所用的引脚的编号。
-2. 在`private`部分定义一个`Dht11`，并在建构函数处用`pin`参数初始化它。
+1. 在构造函数`TemWatcher()`中添加一个参数（`uint8_t pin`）表示 DHT11 传感器传输数据所用的引脚的编号。
+2. 在`private`部分定义一个`Dht11`，并在构造函数处用`pin`参数初始化它。
 3. 重载`value()`函数，参照 [Dht11 库提供的示例](https://github.com/adalton/arduino/blob/master/projects/Dht11_Library/TempHumidity.cpp)，在`value()`中编写读取传感器数据的代码。将读数结果放在`ACL::Variant()`中返回，比如`return ACL::Variant(dht11Sensor.getTemperature());`。如果读数过程中遇到了异常情况，则返回`ACL::Variant(ACL::null)`。
 
 示例：
