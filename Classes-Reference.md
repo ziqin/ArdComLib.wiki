@@ -1,3 +1,17 @@
+# 目录
+
+- [`Messenger`](#messenger)
+- [`Watcher`](#watcher)
+- [`DigitalWatcher`](#digitalwatcher)
+- [`AnalogWatcher`](#analogwatcher)
+- [`AverageWatcher`](#averagewatcher)
+- [`MultiWatcher`](#multiwatcher)
+- [`TransWatcher`](#template-typename-t-transwatcher)
+
+---
+
+# Classes
+
 ## `Messenger`
 
 ### 介绍
@@ -35,6 +49,7 @@ msgr.addWatcher(&watcher);
 msgr.work();
 ```
 
+---
 
 ## `Watcher`
 
@@ -61,6 +76,7 @@ msgr.work();
 
  返回该`Watcher`实例的读数
 
+---
 
 ## `DigitalWatcher`
 
@@ -88,6 +104,7 @@ msgr.work();
 DigitalWatcher human("Human", 7);
 ```
 
+---
 
 ## `AnalogWatcher`
 
@@ -114,6 +131,8 @@ DigitalWatcher human("Human", 7);
 ```c++
 AnalogWatcher light("Sunlight", 0);
 ```
+
+---
 
 ## `AverageWatcher`
 
@@ -142,6 +161,7 @@ AnalogWatcher light("Sunlight", 0);
 AverageWatcher light("Sunlight", 0, 5);
 ```
 
+---
 
 ## `MultiWatcher`
 
@@ -177,6 +197,7 @@ light.addSensor(1);
 light.addSensor(2);
 ```
 
+---
 
 ## `template <typename T> TransWatcher`
 
