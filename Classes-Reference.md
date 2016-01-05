@@ -203,7 +203,7 @@ light.addSensor(2);
 
 ### 介绍
 
-获取模拟信号传感器读数，并将这个读数作为用户指定函数的参数进行计算。支持 `T (int)` 和 `T (unsigned)` 型的用户函数（`T`为模板参数）。
+获取模拟信号传感器读数，并将这个读数作为用户指定函数的参数进行计算。支持 `T (int)` 型的用户函数（`T`为模板参数）。
 
 ### 继承关系
 
@@ -216,10 +216,6 @@ light.addSensor(2);
 
  初始化 （参数：名称，引脚编号，参数类型为`int`的用户函数）
  
-- `template <typename T> TransWatcher<T>::TransWatcher(const String& name, uint8_t pin, T (*func)(unsigned))`
-
- 初始化 （参数：名称，引脚编号，参数类型为`unsigned`的用户函数）
- 
 - `template <typename T> Variant TransWatcher<T>::value() override`
 
  返回用户函数对传感器读数的转换结果
@@ -227,14 +223,25 @@ light.addSensor(2);
 ### 示例
 
 ```c++
-float frh(int celsius)
+float cel2fah(int celsius)
 {
-    return celsius * 1.8 + 32;
+  return celsius * 1.8 + 32;
 }
 
 void setup()
 {
-    TransWatcher<float> fTempt("Fahrenheit", 0, frh);
-    // ...
+  TransWatcher<float> fTempt("Fahrenheit", 0, cel2fah);
+    
+  // if enabled C++ 11
+  TransWatcher<int> light("Sunlight", 1, [](int v) {
+    if (v < 200)
+      return 0;
+    else if (v < 500)
+      return 1;
+    else
+      return 2;
+  });
+
+  // ...
 }
 ```
