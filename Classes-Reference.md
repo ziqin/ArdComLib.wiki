@@ -232,7 +232,7 @@ void setup()
 {
   TransWatcher<float> fTempt("Fahrenheit", 0, cel2fah);
     
-  // if enabled C++ 11
+  // if enabled C++ 11, you can use lambda expression as well
   TransWatcher<int> light("Sunlight", 1, [](int v) {
     if (v < 200)
       return 0;
