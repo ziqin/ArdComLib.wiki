@@ -46,7 +46,7 @@ private:
 
 ### 二、引入库
 
-在 Internet 上我们可以找到不少用于读取 DHT11 传感器的库。这里我们以 [GitHub.com/addalton](https://github.com/adalton/arduino/tree/master/projects/Dht11_Library) 提供的为例。
+在 Internet 上我们可以找到不少用于读取 DHT11 传感器的库。这里我们以 [GitHub.com/adalton](https://github.com/adalton/arduino/tree/master/projects/Dht11_Library) 提供的为例。
 
 1. 下载安装好上述 DHT11 库后，Arduino IDE 的 `libraries` 目录应该有这样的结构：
 
